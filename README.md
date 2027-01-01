@@ -1,5 +1,7 @@
 # jamsite-cli
 
+> **This repository has moved.** Development continues in [jamsite/jamsite](https://github.com/jamsite/jamsite/tree/master/packages/jamsite-cli), with the full history. The npm package is still `@jamsite/jamsite-cli`.
+
 Jamsite cli - JAMstack framework command line interface.
 
 ## Install
